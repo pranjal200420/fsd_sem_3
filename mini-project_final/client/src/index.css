@@ -1,0 +1,16 @@
+:root {
+  --font-display: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+  --font-ui: "Gill Sans", "Trebuchet MS", Tahoma, sans-serif;
+  --font-mono: "Cascadia Mono", "Lucida Console", Monaco, monospace;
+  font-family: var(--font-ui);
+  color: #20222b;
+  background: #f7f8fc;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button, input, textarea, select { font: inherit; }
+button { cursor: pointer; }
